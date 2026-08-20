@@ -1,7 +1,7 @@
 <h1 align="center">Blaise Moses</h1>
 
 <p align="center">
-  <strong>AI Engineer</strong>
+  <strong>Senior AI Engineer</strong>
 </p>
 <p align="center">
   Building and Evaluating AI Architecture | Helping teams to leverage AI
