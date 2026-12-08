@@ -31,9 +31,9 @@ Most days fall into three buckets:
 
 ---
 
-## Personal Projects
+## OSS projects
 
-Most of the projects on here are me proving out an idea, building a lightweight POC to get buy-in for something at work, or just scratching my own itch. I care more about the patterns and lessons than making things pretty for the most part, though occasionally I will scale something if I find value.
+Most of the projects on my personal are me proving out an idea, building a lightweight POC to get buy-in for something at work, or just scratching my own itch to write something. I care more about the patterns and lessons than making things pretty for the most part, though occasionally I will scale something if I think theres value.
 
 A couple examples of this are: 
 
