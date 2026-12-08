@@ -31,9 +31,9 @@ In my current role, I work as a Senior AI Engineer and Technical Lead, where I l
 
 ## OSS projects
 
-Though I don't have as much time as I'd like to build these days, I do occasionally throw together something somewhat cohesive when solving my own problems or playing with a new model release yields something I think might be broadly useful. 
+Though I don't have as much time as I'd like to build these days, when solving my own problems or playing with a new model release yields something cohesive I'll usually throw it on here.
 
-A few cool ones on here are: 
+A couple cool ones this year were: 
 
 - [Playback MCP](https://github.com/BlaiseMoses01/playback-mcp), an MCP server + Chrome Extension pair that lets MCP clients manipulate and process YouTube videos. This one started as a bespoke monolith I built for driving my guitar practice sessions, but I later split off the transcription and orchestration piece to summarize lectures, conferences and other releases from channels I follow, this helps me keep up with the industry when I'm short on time.It's live on the Chrome Store and NPM! 
 
