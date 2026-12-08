@@ -1,10 +1,10 @@
 <h1 align="center">Blaise Moses</h1>
 
 <p align="center">
-  <strong>Senior AI Engineer</strong>
+  <strong>Senior AI Engineer, Technical Lead</strong>
 </p>
 <p align="center">
-  Building and Evaluating AI Architecture | Helping teams to leverage AI
+  Scaling AI into production systems | Helping teams to leverage AI
 </p>
 <div align="center">
 
